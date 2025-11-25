@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Você, Debora ❤️</title>
+    <style>
+        /* Estilos gerais da página */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            color: #333;
+            padding: 15px; /* Adiciona uma pequena margem no corpo */
+        }
+
+        /* Container principal do conteúdo */
+        .container {
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 40px 50px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            max-width: 650px;
+            width: 100%; /* Garante que o container não ultrapasse a tela */
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        /* Animação de entrada suave */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Estilo do título principal */
+        h1 {
+            color: #d63384;
+            font-size: 2.8em;
+            margin-bottom: 10px;
+        }
+
+        /* Estilo do subtítulo */
+        h2 {
+            color: #6c757d;
+            font-size: 1.5em;
+            margin-top: 30px;
+            margin-bottom: 20px;
+        }
+
+        /* Estilo dos parágrafos */
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+            color: #495057;
+        }
+
+        /* Estilo da lista de motivos */
+        .reasons-list {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .reasons-list li {
+            background-color: #f8f9fa;
+            margin-bottom: 12px;
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 5px solid #d63384;
+            transition: transform 0.3s ease;
+        }
+
+        .reasons-list li:hover {
+            transform: scale(1.03);
+        }
+
+        /* Estilo do botão */
+        .heart-button {
+            background-color: #d63384;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1em;
+            border-radius: 50px;
+            cursor: pointer;
+            margin-top: 30px;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .heart-button:hover {
+            background-color: #b02a5b;
+            transform: scale(1.05);
+        }
+
+        /* Mensagem secreta que aparece */
+        #surprise-message {
+            display: none;
+            margin-top: 25px;
+            font-size: 1.3em;
+            color: #d63384;
+            font-weight: bold;
+            animation: fadeIn 1s;
+        }
+
+        /* Rodapé com a assinatura */
+        .footer {
+            margin-top: 40px;
+            font-style: italic;
+            color: #6c757d;
+        }
+
+        /* --- Estilos para Celular (Dispositivos menores que 768px) --- */
+        @media (max-width: 768px) {
+            .container {
+                padding: 25px 20px; /* Reduz o padding interno */
+            }
+
+            h1 {
+                font-size: 2.2em; /* Reduz o tamanho do título */
+            }
+
+            h2 {
+                font-size: 1.3em; /* Reduz o tamanho do subtítulo */
+            }
+
+            p, .reasons-list li {
+                font-size: 1.1em; /* Ajusta o tamanho do texto */
+            }
+
+            .heart-button {
+                width: 90%; /* Faz o botão ocupar mais largura */
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Para a minha princesa... Debora Vezetiv</h1>
+        <p>
+            Pensei em uma forma diferente de te dizer algumas coisas. Coisas que talvez eu não diga o suficiente, mas que sinto todos os dias.
+        </p>
+
+        <h2>Por que eu te amo...</h2>
+        <ul class="reasons-list">
+            <li>Pelo seu sorriso que tem o poder de iluminar o meu dia mais cinzento.</li>
+            <li>Pela sua inteligência e pela paixão que você coloca em tudo o que faz.</li>
+            <li>Pelo jeito como você transforma até os meus silêncios em conforto.</li>
+            <li>Pela paz que sinto só de estar ao seu lado. Você é o meu porto seguro.</li>
+            <li><strong>Pelo instante em que nossos olhares se encontram e tudo ao redor simplesmente desaparece...</strong></li>
+        </ul>
+
+        <button class="heart-button" onclick="revealSurprise()">Clique aqui para um segredo ❤️</button>
+
+        <p id="surprise-message">
+            Você é a pessoa mais incrível e especial que já conheci. Obrigado por existir na minha vida.
+        </p>
+
+        <div class="footer">
+            <p>Com todo o meu amor e carinho,</p>
+            <p><strong>Luan Dhony</strong></p>
+        </div>
+    </div>
+
+    <script>
+        function revealSurprise() {
+            const message = document.getElementById('surprise-message');
+            // Alterna a visibilidade da mensagem secreta
+            if (message.style.display === 'none' || message.style.display === '') {
+                message.style.display = 'block';
+            } else {
+                message.style.display = 'none';
+            }
+        }
+    </script>
+
+</body>
+</html>
